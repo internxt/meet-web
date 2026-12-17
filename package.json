@@ -134,7 +134,7 @@
         "redux": "4.0.4",
         "redux-thunk": "2.4.1",
         "seamless-scroll-polyfill": "2.1.8",
-        "semver": "7.5.4",
+        "semver": "7.8.6",
         "stream": "npm:stream-browserify",
         "text-encoding": "0.7.0",
         "ts-ebml": "^3.0.1",
